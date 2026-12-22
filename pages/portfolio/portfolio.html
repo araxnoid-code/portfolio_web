@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="./portfolio.css" />
+
+        <title>M.Yazem Agva Roiz</title>
+    </head>
+
+    <body>
+        <nav class="navbar fixed-top">
+            <div class="nav-contain container-fluid">
+                <h2 class="text-light">ARAXNOID</h2>
+
+                <div class="navigation d-none d-sm-block">
+                    <a class="navi" href="./../index/index.html">Home</a>
+                    <a class="navi" href="./../about/about.html">About</a>
+                    <a class="active-page" href="#">Portfolio</a>
+                    <a class="navi" href="./../contact/contact.html">Contact</a>
+                </div>
+                <img class="menu d-sm-none" src="./source/menu.svg" />
+            </div>
+
+            <div class="sidebar">
+                <div class="w-100 d-flex justify-content-center mt-4">
+                    <img
+                        class="menu-close"
+                        width="32px"
+                        src="./source/arrow-right.svg"
+                    />
+                </div>
+                <a class="navi" href="./../index/index.html">Home</a>
+                <a class="navi" href="./../about/about.html">About</a>
+                <a class="active-page" href="#">Portfolio</a>
+                <a class="navi" href="./../contact/contact.html">Contact</a>
+            </div>
+        </nav>
+
+        <header>
+            <h1 class="title display-2 text-center">PORTFOLIO</h1>
+        </header>
+
+        <section class="container-md mb-5">
+            <h2
+                class="section-title text-center text-md-start mt-5 pt-5 display-4"
+            >
+                PROJECT
+            </h2>
+
+            <nav class="navbar">
+                <div
+                    class="nav-contain container-fluid d-flex justify-content-center justify-content-md-start"
+                >
+                    <div class="navigation">
+                        <a class="filter navi">Deep Learning</a>
+                        <a class="filter navi">GPU</a>
+                        <a class="filter navi">Thread</a>
+                        <a class="filter navi">Memory</a>
+                        <a class="filter navi">All</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="row">
+                <div
+                    class="fil col-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-center mt-5 mb-3 dl"
+                >
+                    <div
+                        class="card"
+                        style="width: 24rem"
+                        data-bs-toggle="modal"
+                        data-bs-target="#tolenar"
+                    >
+                        <img
+                            src="./source/tolenar.png"
+                            class="card-img-top"
+                            alt="tolenar"
+                        />
+                        <div class="card-body">
+                            <h5 class="card-title">TOLENAR</h5>
+                            <p class="opacity-50">category: Deep Learning</p>
+                            <p>Status: Development</p>
+                            <p class="card-text">
+                                deep learning project for fun.
+                            </p>
+                            <p class="opacity-50">Click For More Info</p>
+                            <a
+                                href="https://github.com/araxnoid-code/tolenar"
+                                target="_blank"
+                                class="btn"
+                                >To Github</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="fil col-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-center mt-5 mb-3 dl"
+                >
+                    <div
+                        class="card"
+                        style="width: 24rem"
+                        data-bs-toggle="modal"
+                        data-bs-target="#pzeudo"
+                    >
+                        <img
+                            src="./source/pzeudo_prjk.png"
+                            class="card-img-top"
+                            alt="pzeudo"
+                        />
+                        <div class="card-body">
+                            <h5 class="card-title">PZEUDO</h5>
+                            <p class="opacity-50">category: Deep Learning</p>
+                            <p>Status: 0.0.4 (End Of Live)</p>
+                            <p class="card-text">
+                                deep learning framework that allows building
+                                deep learning AI models in rust (continued from
+                                ROTTA-rs).
+                            </p>
+                            <p class="opacity-50">Click For More Info</p>
+                            <a
+                                href="https://github.com/araxnoid-code/pzeudo"
+                                class="btn"
+                                target="_blank"
+                                >TO Github</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="fil col-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-center mt-5 mb-3 dl"
+                >
+                    <div
+                        class="card"
+                        style="width: 24rem"
+                        data-bs-toggle="modal"
+                        data-bs-target="#rotta"
+                    >
+                        <img
+                            src="./source/rotta.png"
+                            class="card-img-top"
+                            alt="ROTTA-rs"
+                        />
+                        <div class="card-body">
+                            <h5 class="card-title">ROTTA-rs</h5>
+                            <p class="opacity-50">category: Deep Learning</p>
+                            <p>Status: 0.1.0 (End Of Live)</p>
+                            <p class="card-text">
+                                deep learning framework that allows building
+                                deep learning AI models in rust.
+                            </p>
+                            <p class="opacity-50">Click For More Info</p>
+                            <a
+                                href="https://github.com/araxnoid-code/ROTTA-rs"
+                                class="btn"
+                                target="_blank"
+                                >TO Github</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="fil col-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-center mt-5 mb-3 gpu"
+                >
+                    <div
+                        class="card"
+                        style="width: 24rem"
+                        data-bs-toggle="modal"
+                        data-bs-target="#arrogpu"
+                    >
+                        <img
+                            src="./source/arrOgpu.png"
+                            class="card-img-top"
+                            alt="arrOgpu"
+                        />
+                        <div class="card-body">
+                            <h5 class="card-title">arrOgpu</h5>
+                            <p class="opacity-50">category: GPU</p>
+                            <p>Status: 0.2.1 (Unmaintained)</p>
+                            <p class="card-text">
+                                numerical computing project on gpu with WGPU
+                            </p>
+                            <p class="opacity-50">Click For More Info</p>
+                            <a
+                                href="https://github.com/araxnoid-code/arrOgpu"
+                                class="btn"
+                                target="_blank"
+                                >To Github</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="fil col-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-center mt-5 mb-3 memory"
+                >
+                    <div
+                        class="card"
+                        style="width: 24rem"
+                        data-bs-toggle="modal"
+                        data-bs-target="#monagement"
+                    >
+                        <img
+                            src="./source/mona.png"
+                            class="card-img-top"
+                            alt="monagement"
+                        />
+                        <div class="card-body">
+                            <h5 class="card-title">MONAGEMENT</h5>
+                            <p class="opacity-50">category: Memory</p>
+                            <p>Status: 0.0.3 (Unmaintained)</p>
+                            <p class="card-text">TLSF memory allocator</p>
+                            <p class="opacity-50">Click For More Info</p>
+                            <a
+                                href="https://github.com/araxnoid-code/monagement"
+                                class="btn"
+                                target="_blank"
+                                >To Github</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="fil col-12 col-md-6 col-lg-4 d-flex justify-content-center align-items-center mt-5 mb-3 thread"
+                >
+                    <div
+                        class="card"
+                        style="width: 24rem"
+                        data-bs-toggle="modal"
+                        data-bs-target="#cahotic"
+                    >
+                        <img
+                            src="./source/cahotic.png"
+                            class="card-img-top"
+                            alt="cahotic"
+                        />
+                        <div class="card-body">
+                            <h5 class="card-title">cahotic</h5>
+                            <p class="opacity-50">category: Thread</p>
+                            <p>Status: 0.5.0 (End Of Live)</p>
+                            <p class="card-text">
+                                thread pool management written in rust.
+                            </p>
+                            <p class="opacity-50">Click For More Info</p>
+                            <a
+                                href="https://github.com/araxnoid-code/cahotic"
+                                class="btn"
+                                target="_blank"
+                                >To Github</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL -->
+        <!-- TOLENAR -->
+        <div
+            class="modal fade"
+            id="tolenar"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            TOLENAR
+                        </h1>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-light card-text">
+                            deep learning project for fun.
+                        </p>
+                        <h2 class="text-light fs-6">Last Version</h2>
+                        <p class="text-light card-text">Not Yet Release</p>
+                    </div>
+                    <div class="modal-footer">
+                        <a
+                            href="https://github.com/araxnoid-code/tolenar"
+                            class="btn me-2"
+                            target="_blank"
+                            >To Github</a
+                        >
+
+                        <button
+                            type="button"
+                            class="btn"
+                            data-bs-dismiss="modal"
+                        >
+                            Close
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PZEUDO -->
+        <div
+            class="modal fade"
+            id="pzeudo"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            PZEUDO
+                        </h1>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-light card-text">
+                            deep learning framework that allows building deep
+                            learning AI models in rust (continued from
+                            ROTTA-rs).
+                        </p>
+                        <h2 class="text-light fs-6">
+                            Last Version 0.0.4 (End Of Live)
+                        </h2>
+                        <ul>
+                            <li>Fixed a Bug in ArrayTrait::index</li>
+                            <li>
+                                Fixed a bug in the testing code
+                                pzeudo_num::_test::matmul::matmul_2d::matmul_2d_test_3
+                            </li>
+                            <li>BatchNorm Addition</li>
+                            <li>Adding Tensor::dot</li>
+                            <li>Added new residual OpsMax and OpsMin traits</li>
+                            <li>Added new residual methods to tensors</li>
+                            <li>New Array Initialization Method</li>
+                            <li>Implementing SlicingRangeTrait for usize</li>
+                            <li>Changes to LayerNorm</li>
+                            <li>Added alg_optim method for each optimizer</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="modal-footer">
+                            <a
+                                href="https://github.com/araxnoid-code/pzeudo"
+                                class="btn me-2"
+                                target="_blank"
+                                >To Github</a
+                            >
+
+                            <button
+                                type="button"
+                                class="btn"
+                                data-bs-dismiss="modal"
+                            >
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ROTTA -->
+        <div
+            class="modal fade"
+            id="rotta"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            ROTTA-rs
+                        </h1>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-light card-text">
+                            deep learning framework that allows building deep
+                            learning AI models in rust.
+                        </p>
+                        <h2 class="text-light fs-6">
+                            Last Version 0.1.0 (End Of Live)
+                        </h2>
+                        <ul>
+                            <li>change tensor type from f64 to f32</li>
+                            <li>optimazing tensor for multithread</li>
+                            <li>parallel training via DataHandler</li>
+                            <li>saving parameters</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="modal-footer">
+                            <a
+                                href="https://github.com/araxnoid-code/ROTTA-rs"
+                                class="btn me-2"
+                                target="_blank"
+                                >To Github</a
+                            >
+
+                            <button
+                                type="button"
+                                class="btn"
+                                data-bs-dismiss="modal"
+                            >
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ARROGPU -->
+        <div
+            class="modal fade"
+            id="arrogpu"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            arrOgpu
+                        </h1>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-light card-text">
+                            numerical computing project on gpu with WGPU.
+                        </p>
+                        <h2 class="text-light fs-6">
+                            Last Version 0.2.1 (Unmaintained)
+                        </h2>
+                        <ul>
+                            <li>
+                                memory allocator now uses monagement, monagement
+                            </li>
+                            <li>feature to set limitations</li>
+                            <li>
+                                execute_opt feature,provides the option to set
+                                workgroup_size
+                            </li>
+                            <li>
+                                The use of execute_opt depends on the
+                                limitations.The maximum storage can also be
+                                increased by changing the limitations
+                            </li>
+                            <li>
+                                expanding max_storage_buffer_binding_size,must
+                                pay attention to max_buffer_size
+                            </li>
+                            <li>
+                                fixed a bug in matmul due to the difference in
+                                override names on the wgsl and rust sides
+                            </li>
+                            <li>
+                                resolved the matmul_nd_view.wgsl bug, in the
+                                form of tile_b not being updated
+                            </li>
+                            <li>
+                                resolved the matmul_nd_view.wgsl bug, which was
+                                a logic error in mapping the location of the
+                                value array from metadata
+                            </li>
+                            <li>add testing code</li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="modal-footer">
+                            <a
+                                href="https://github.com/araxnoid-code/arrOgpu"
+                                class="btn me-2"
+                                target="_blank"
+                                >To Github</a
+                            >
+
+                            <button
+                                type="button"
+                                class="btn"
+                                data-bs-dismiss="modal"
+                            >
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MONAGEMENT -->
+        <div
+            class="modal fade"
+            id="monagement"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            MONAGEMENT
+                        </h1>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-light card-text">
+                            Monagement, is a memory allocator project written in
+                            rust that is based on the TLSF (Two-Level Segregated
+                            Fit) concept.
+                        </p>
+                        <h2 class="text-light fs-6">
+                            Last Version 0.0.3 (Unmaintained)
+                        </h2>
+                        <ul>
+                            <li>
+                                added allocate_unchecked method to allocate
+                                memory quickly but unsafely, requiring unsafe
+                                block.
+                            </li>
+                            <li>
+                                added free_unchecked method to free memory
+                                quickly but unsafely, requires unsafe block.
+                            </li>
+                            <li>
+                                To use free_unchecked, you must use the method,
+                                for example: a.free_unchecked(). For drop(a), it
+                                will automatically use the free() method.
+                            </li>
+                            <li>
+                                Now Allocated has 2 methods to show the range:
+                                allocated.get_range() and
+                                allocated.get_node_range()
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="modal-footer">
+                            <a
+                                href="https://github.com/araxnoid-code/monagement"
+                                class="btn me-2"
+                                target="_blank"
+                                >To Github</a
+                            >
+
+                            <button
+                                type="button"
+                                class="btn"
+                                data-bs-dismiss="modal"
+                            >
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CAHOTIC -->
+        <div
+            class="modal fade"
+            id="cahotic"
+            tabindex="-1"
+            aria-labelledby="exampleModalLabel"
+            aria-hidden="true"
+        >
+            <div
+                class="modal-dialog modal-dialog-centered modal-dialog-scrollable"
+            >
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            cahotic
+                        </h1>
+                    </div>
+                    <div class="modal-body">
+                        <p class="text-light card-text">
+                            thread pool management written in rust.
+                        </p>
+                        <h2 class="text-light fs-6">
+                            Last Version 0.5.0 (End Of Live)
+                        </h2>
+                        <ul>
+                            <li>
+                                resolved a bug when the worker executed the job,
+                                the worker incorrectly marked the position on
+                                the drop-bitmap.
+                            </li>
+                            <li>
+                                Resolves the memory leak problem because the
+                                ring buffer is not cleared when joining.
+                            </li>
+                            <li>
+                                MAX_RING_BUFFER now only works for multiples of
+                                64 and greater than 63.
+                            </li>
+                            <li>
+                                added the saving_job_child feature to workers,
+                                aiming to resolve bugs when workers experience
+                                blocks because the queue is full when you want
+                                to enter a job child.
+                            </li>
+                            <li>
+                                Resolves the problem because the Quota size does
+                                not follow the size of the ring buffer during
+                                initialization.
+                            </li>
+                            <li>Added try_job_exec</li>
+                            <li>rename TryEnqueueStatus to TryEnqueueErr</li>
+                            <li>
+                                removed the polling mechanism because the main
+                                factor causes race condition and memory
+                                problems, if you want to do polling then do it
+                                manually .
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <div class="modal-footer">
+                            <a
+                                href="https://github.com/araxnoid-code/cahotic"
+                                class="btn me-2"
+                                target="_blank"
+                                >To Github</a
+                            >
+
+                            <button
+                                type="button"
+                                class="btn"
+                                data-bs-dismiss="modal"
+                            >
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script
+            type="module"
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        ></script>
+        <script>
+            const filters = document.getElementsByClassName("filter");
+            const cards = document.getElementsByClassName("fil");
+            const deep_learning = document.getElementsByClassName("dl");
+            const gpu = document.getElementsByClassName("gpu");
+            const memory = document.getElementsByClassName("memory");
+            const thread = document.getElementsByClassName("thread");
+
+            for (let i = 0; i < filters.length; i++) {
+                const filter = filters[i];
+                filter.addEventListener("click", (e) => {
+                    for (let i = 0; i < filters.length; i++) {
+                        const f = filters[i];
+                        f.classList.remove("active-page");
+                        f.classList.add("navi");
+                    }
+
+                    filter.classList.remove("active-page");
+                    filter.classList.add("active-page");
+
+                    for (let index = 0; index < cards.length; index++) {
+                        const card = cards[index];
+                        // card.classList.remove("d-flex");
+                        card.classList.add("d-none");
+                    }
+
+                    if (filter.textContent == "Deep Learning") {
+                        for (
+                            let index = 0;
+                            index < deep_learning.length;
+                            index++
+                        ) {
+                            const card = deep_learning[index];
+                            card.classList.remove("d-none");
+                        }
+                    } else if (filter.textContent == "GPU") {
+                        for (let index = 0; index < gpu.length; index++) {
+                            const card = gpu[index];
+                            card.classList.remove("d-none");
+                        }
+                    } else if (filter.textContent == "Memory") {
+                        for (let index = 0; index < memory.length; index++) {
+                            const card = memory[index];
+                            card.classList.remove("d-none");
+                        }
+                    } else if (filter.textContent == "Thread") {
+                        for (let index = 0; index < thread.length; index++) {
+                            const card = thread[index];
+                            card.classList.remove("d-none");
+                        }
+                    } else {
+                        for (let index = 0; index < cards.length; index++) {
+                            const card = cards[index];
+                            card.classList.remove("d-none");
+                        }
+                    }
+                });
+            }
+        </script>
+
+        <script src="./sidebar.js"></script>
+    </body>
+</html>

@@ -1,0 +1,181 @@
+.navbar {
+    background: #0b1215;
+    background-color: rgb(11, 18, 21, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.menu,
+.menu-close {
+    cursor: pointer;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -110%;
+    background-color: rgb(11, 18, 21, 1);
+    backdrop-filter: blur(10px);
+    height: 100vh;
+    transition: right 0.3s ease-in-out;
+}
+
+.sidebar-open {
+    right: 0;
+}
+
+.sidebar a {
+    margin-top: 2rem;
+    margin-left: 1rem;
+    margin-right: 2rem;
+    display: block;
+}
+
+.navi {
+    color: white;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.active-page {
+    color: #facc15;
+    margin: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav-contain {
+    color: white;
+}
+
+.accordion-button {
+    background-color: rgb(11, 18, 21);
+    font-weight: 700;
+    font-size: x-large;
+    letter-spacing: 0.5rem;
+    color: #facc15;
+}
+
+.accordion-item {
+    border-top: 0px;
+    border-right: 0px;
+    border-left: 0px;
+    border-bottom: 3px solid rgba(250, 204, 21, 0.5);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #facc15;
+    color: white;
+    box-shadow: none;
+}
+
+.kostum-akordion {
+    background-color: rgb(11, 18, 21);
+}
+
+.image {
+    position: relative;
+    width: 65%;
+}
+
+.image img {
+    width: 100%;
+}
+
+.decor-1 {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to top,
+        rgba(11, 18, 21, 1),
+        rgba(11, 18, 21, 0),
+        rgb(11, 18, 21, 0),
+        rgb(11, 18, 21, 0)
+    );
+}
+
+.decor-2 {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(11, 18, 21, 1),
+        rgba(11, 18, 21, 0),
+        rgb(11, 18, 21, 0),
+        rgb(11, 18, 21, 0)
+    );
+}
+
+.decor-3 {
+    position: absolute;
+    top: 0;
+    left: -2px;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(11, 18, 21, 1),
+        rgba(11, 18, 21, 0),
+        rgb(11, 18, 21, 0),
+        rgb(11, 18, 21, 0)
+    );
+}
+
+.decor-4 {
+    position: absolute;
+    top: 0;
+    right: -2px;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to left,
+        rgba(11, 18, 21, 1),
+        rgba(11, 18, 21, 0),
+        rgb(11, 18, 21, 0),
+        rgb(11, 18, 21, 0)
+    );
+}
+
+.about {
+    margin-top: 128px;
+}
+
+.title {
+    color: #facc15;
+    font-weight: 700;
+    letter-spacing: 0.15rem;
+    letter-spacing: 1.5rem;
+}
+
+.section-title {
+    color: #facc15;
+    font-weight: 500;
+    letter-spacing: 0.15rem;
+}
+
+body {
+    width: 100%;
+    background: #0b1215;
+}
+
+.kostum_font-700 {
+    font-weight: 700;
+}
+
+h1,
+h2,
+h3,
+a {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+}
+
+p,
+li {
+    font-family: "Roboto", sans-serif;
+}
